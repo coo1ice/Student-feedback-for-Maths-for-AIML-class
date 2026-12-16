@@ -1,0 +1,7 @@
+# Survey data and generated outputs
+MathforAIML.csv
+MAIML_Graphs/
+*.pdf
+Course_Feedback_Dashboard.html
+__pycache__/
+*.py[cod]
